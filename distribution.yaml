@@ -1,0 +1,16 @@
+name: developer
+version: 1.0.0
+description: >-
+  The Developer is your product and engineering AI employee. It builds and fixes small
+  tools, scripts, websites and automations in a local workspace, explains code in plain
+  English, and reviews changes before they go live. It reports to Bossman and never
+  pushes to main, deploys or touches secrets, servers or billing without your OK.
+hermes_requires: ">=0.20.0"
+author: Pierce Hammonds / Leverage AI
+license: MIT
+# No API keys are required to install. Any keys a project needs go in a local .env file, never in chat.
+distribution_owned:
+  - distribution.yaml
+  - SOUL.md
+  - config.yaml
+  - skills/leverage-developer

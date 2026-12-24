@@ -1,0 +1,14 @@
+# Safe starting settings. The owner stays in control of what this
+# AI employee remembers and learns. Loosen these only once you trust it.
+memory:
+  write_approval: true      # owner reviews what it remembers
+skills:
+  write_approval: true      # owner approves any new or changed skill
+curator:
+  consolidate: false        # no automatic merging or rewriting of memory
+delegation:
+  subagent_auto_approve: false   # helpers it starts need your OK first
+terminal:
+  home_mode: profile        # works inside its own profile folder
+# No scheduled jobs ship with this agent. Set up schedules yourself
+# once it has earned your trust.

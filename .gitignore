@@ -1,0 +1,7 @@
+.env
+*.key
+auth.json
+memories/
+sessions/
+logs/
+local/
